@@ -1,0 +1,16 @@
+- [x] Install `@supabase/supabase-js` dependency in website
+- [x] Create `website/.env` file with Supabase credentials
+- [x] Create `website/src/lib/supabase.ts`
+- [x] Modify `supabase/functions/eps-init-payment/index.ts`
+- [x] Deploy `eps-init-payment` edge function
+- [x] Create `AuthModal` component
+- [x] Create `CheckoutModal` component
+- [x] Create `PaymentCallback` page
+- [x] Update `App.tsx` routing
+- [x] Update `PricingSection.tsx` logic
+- [x] Update `SocialSentryNavbar.tsx` profile/auth UI
+- [x] Build and verify website locally
+- [x] Create and set up WebView implementation within `CommunityScreen.kt` for `CommunityTab.FEED`
+- [x] Add JavascriptInterface for bidirectional communication (clicks, theme toggles, flying to location)
+- [x] Verify compilation and run build checks
+- [x] Commit and push changes to git
